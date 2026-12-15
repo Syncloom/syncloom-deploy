@@ -6,6 +6,8 @@ COPY syncloom-web/package.json syncloom-web/package-lock.json* ./
 RUN npm install --no-audit --no-fund
 COPY syncloom-web/ ./
 # the WebAssembly bindings (src/lib/wasm) are committed; rebuild them with syncloom-web/build-wasm.sh
+ARG SYNCLOOM_VERSION=
+ENV SYNCLOOM_VERSION=$SYNCLOOM_VERSION
 RUN npm run build
 
 FROM nginx:1.27-alpine

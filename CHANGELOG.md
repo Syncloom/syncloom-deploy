@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic versioning](https://semver.org/). Syncloom is a public preview until 1.0.
 
+## [0.2.0] - 2026-12-15
+
+### Changed
+- The images contain server 0.2.0 and web 0.2.0: post-quantum hybrid sharing (X25519 + ML-KEM-768), the installed versions shown in the web app (sidebar and Settings > About), and a fix for the wrong "expires just now" label on public links.
+- The web image takes its version from the `SYNCLOOM_VERSION` build argument (falls back to the web app's own version).
+- GitHub Actions in the release workflows updated (checkout, upload/download-artifact, docker/login-action).
+
 ## [0.1.3] - 2026-11-02
 
 ### Changed
