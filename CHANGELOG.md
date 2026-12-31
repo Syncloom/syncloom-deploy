@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic versioning](https://semver.org/). Syncloom is a public preview until 1.0.
 
+## [0.4.2] - 2026-12-31
+
+### Fixed
+- The images contain server 0.4.2 and web 0.4.2: a much faster Trash page, and nothing new can be uploaded into a trashed folder. There is no 0.4.1 image; 0.4.1 was for the Mac app and Linux only.
+
 ## [0.4.0] - 2026-12-31
 
 ### Changed
