@@ -2,6 +2,11 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [semantic versioning](https://semver.org/). Syncloom is a public preview until 1.0.
 
+## [0.7.0] - 2027-01-01
+
+### Changed
+- The images contain server 0.7.0 and web 0.7.0: large downloads are streamed, so they work in Safari.
+
 ## [0.6.2] - 2027-01-01
 
 ### Changed
