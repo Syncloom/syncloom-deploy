@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 URL=${SYNCLOOM_URL:-http://localhost:8088}
-CLI=${SYNCLOOM_CLI:-$PWD/syncloom-linux/target/debug/syncloom}
+CLI=${SYNCLOOM_CLI:-$PWD/syncloom-cli/target/debug/syncloom}
 WORK=$(mktemp -d); export SYNCLOOM_NO_KEYRING=1 SYNCLOOM_PASSWORD='correct horse battery staple' SYNCLOOM_CONFIG_DIR=$WORK/cfg
 USER_NAME=xclient
 
